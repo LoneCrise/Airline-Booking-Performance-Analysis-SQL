@@ -49,12 +49,7 @@ These are findings from a **fictional dataset**, not a real airline. Completed p
 Airline-SQL-Analysis/
 ├── README.md
 ├── airlineanalysis.sql
-├── Airline_SQL_Project_Report.docx
-├── Airline_SQL_Presentation.pptx
-├── diagrams/
-│   └── airline_er_diagram.png
-└── screenshots/
-    └── numbered SQL evidence screenshots
+│── airline_er_diagram.png
 ```
 
 ## Limits and next steps
